@@ -39,6 +39,24 @@ Automatically set the field to now when the data is first created. Useful for cr
 ### date-time-field
 A date and time, represented as int-field. Takes the same extra arguments as date-field.
 
+### int-field
+An integer. Values from -2147483648 to 2147483647 are safe in all databases.
+
+### pos-int-field
+An integer. Values from 0 to 4294967295 are safe in all databases.
+
+### big-int-field
+An integer. Values from -9223372036854775808 to 9223372036854775807 are safe in all databases.
+
+
+### tiny-int-field
+Like an integer-field, but only allows values under a certain (database-dependent) point.
+Values from -128 to 127 are safe in all databases.
+
+### small-int-field
+Like an integer-field, but only allows values under a certain (database-dependent) point.
+Values from  -32768 to 32767 are safe in all databases.
+
 
 
 
